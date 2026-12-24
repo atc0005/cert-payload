@@ -22,7 +22,8 @@ import (
 // one occurs when decoding the payload.
 //
 // NOTE: Unlike newer stable payload format versions, automatic Forward Format
-// Compatibility (FFC) is unsupported for format version 1.
+// Compatibility (FFC) is unsupported by this format version (as there are no
+// stable format versions prior to format version 1).
 func Decode(dest *CertChainPayload, input io.Reader) error {
 	data, err := io.ReadAll(input)
 	if err != nil {
