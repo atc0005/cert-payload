@@ -36,12 +36,12 @@ var (
 	ErrAutomaticPayloadFormatConversionFailed = errors.New("automatic older payload format conversion to newer format failed")
 
 	// ErrAutomaticPayloadFormatConversionUnsupported indicates that
-	// automatically converting convert an older supported payload to a newer
-	// payload format is unsupported.
+	// automatically converting an older supported payload to a newer payload
+	// format is unsupported.
 	ErrAutomaticPayloadFormatConversionUnsupported = errors.New("automatic payload format conversion is unsupported")
 
 	// ErrAutomaticPayloadFormatConversionDisabled indicates that
-	// automatically converting convert an older supported payload to a newer
-	// payload format is disabled by the caller.
+	// automatically converting an older supported payload to a newer payload
+	// format is disabled by the caller.
 	ErrAutomaticPayloadFormatConversionDisabled = errors.New("automatic payload format conversion is disabled")
 )
